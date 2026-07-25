@@ -1,0 +1,12 @@
+# IntelliJ project files
+.idea/
+*.iml
+out/
+target/
+
+# Compiled Java class files
+*.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
